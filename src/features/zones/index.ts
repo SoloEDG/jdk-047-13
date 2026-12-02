@@ -1,0 +1,10 @@
+export { ZonesPanel } from './ui/ZonesPanel';
+export { createZoneMap, togglePin, resizeBuffer, boundaryLength, boundaryEdges, isBufferIndex, isBufferColumn, defaultBuffer } from './lib/zones';
+export { buildMotif, componentAt } from './lib/motifs';
+export { simulateRehearsal } from './lib/rehearsal';
+export type { RehearsalResult } from './lib/rehearsal';
+export type { Candidate, SolverOutcome, PinConflict, SolverProgress } from './lib/solver';
+export { useZoneSolver } from './lib/useZoneSolver';
+export type { SolverStatus } from './lib/useZoneSolver';
+export { useZones } from './lib/useZones';
+export type { GridTool } from './lib/useZones';

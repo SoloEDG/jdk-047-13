@@ -11,7 +11,7 @@ export function mapEvents(events: CellEvent[], voices: Voice[], size: number): N
     counts[region]++;
     const rank = size - 1 - event.y;
     const midi = Math.min(108, voice.root + Math.floor(rank / scale.length) * 12 + scale[rank % scale.length]);
-    notes.push({ index: event.index, region, kind: event.kind, instrument: voice[event.kind], midi,
+    notes.push({ index: event.index, region, zone: event.zone, kind: event.kind, instrument: voice[event.kind], midi,
       pan: event.x / (size - 1) * 2 - 1, gain: voice.gain * (event.kind === 'death' ? 0.55 : 1), duration: event.kind === 'birth' ? 0.24 : 0.12 });
   }
   return notes;
